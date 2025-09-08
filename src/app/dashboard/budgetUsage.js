@@ -1,5 +1,7 @@
-import { Box, Heading, Progress, Text, VStack, HStack } from '@chakra-ui/react';
+'use client';
+
 import { useState, useEffect } from 'react';
+import { Box, Heading, Progress, Text, VStack, HStack } from '@chakra-ui/react';
 import { getBudgetUsage } from '../budget/routes';
 import { categoryIcons, monthsIndexed } from '../utils';
 

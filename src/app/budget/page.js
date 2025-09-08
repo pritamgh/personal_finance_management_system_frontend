@@ -1,3 +1,5 @@
+'use client';
+
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import {
@@ -21,7 +23,6 @@ import {
 } from '@/components/ui/action-bar';
 import { DialogRoot, DialogTrigger } from '@/components/ui/dialog';
 import { Checkbox } from '@/components/ui/checkbox';
-import DatePicker from 'react-datepicker';
 import 'react-datepicker/dist/react-datepicker.css';
 import {
   MenuContent,
@@ -67,7 +68,6 @@ const BudgetList = () => {
     }
   }, [router]);
 
-  // Fetch budgets
   const fetchBudgets = async () => {
     try {
       const result = await getBudgets();
@@ -181,9 +181,6 @@ const BudgetList = () => {
       <Table.Cell>
         {formattedDate(budget.start_date)} - {formattedDate(budget.end_date)}
       </Table.Cell>
-      {/* <Table.Cell>
-        <BudgetStatus id={budget.id} />
-      </Table.Cell> */}
     </Table.Row>
   ));
 
@@ -267,11 +264,6 @@ const BudgetList = () => {
                 Edit
               </Button>
             </DialogTrigger>
-            {/* <UpdateTransactionForm
-                data={updateData}
-                incomeCategories={incomeCategories}
-                expenseCategories={expenseCategories}
-              /> */}
           </DialogRoot>
 
           <DialogRoot

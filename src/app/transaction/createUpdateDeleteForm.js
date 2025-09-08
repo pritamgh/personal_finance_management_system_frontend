@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import { Button, HStack, Stack, Textarea, Alert, Flex } from '@chakra-ui/react';
 import {

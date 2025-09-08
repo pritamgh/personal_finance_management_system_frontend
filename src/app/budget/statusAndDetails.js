@@ -1,3 +1,6 @@
+'use client';
+
+import { useState } from 'react';
 import { Button, Status, Card, HStack, Text, Progress } from '@chakra-ui/react';
 import {
   DialogActionTrigger,
@@ -11,7 +14,6 @@ import {
   DialogTrigger,
 } from '@/components/ui/dialog';
 import { getBudgetStatus } from './routes';
-import { useState } from 'react';
 
 export const BudgetStatus = ({ id }) => {
   const [amountSpent, setAmountSpent] = useState(null);

@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 import { Grid, GridItem, Flex, Tabs, Stack, Text } from '@chakra-ui/react';
 import { FaChartBar, FaChartLine } from 'react-icons/fa';
