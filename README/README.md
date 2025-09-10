@@ -28,3 +28,10 @@ Create a .prettierrc config file:
 
 then run:
 npx prettier --write .
+
+---
+
+**For PROD:**
+
+npm run build
+npm run start

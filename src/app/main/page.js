@@ -9,14 +9,14 @@ import { LuSettings } from 'react-icons/lu';
 import { CategoriesProvider } from '../context/contextProvider';
 import './style.css';
 
-import TransactionList from '../transaction/page';
-const BudgetList = dynamic(() => import('../budget/page'), {
+import TransactionList from '../transaction/List';
+const BudgetList = dynamic(() => import('../budget/List'), {
   ssr: false,
 });
-const Charts = dynamic(() => import('../stat/page'), {
+const Charts = dynamic(() => import('../stat/statCharts'), {
   ssr: false,
 });
-import Dashboard from '../dashboard/page';
+import Dashboard from '../dashboard/summary';
 
 const Main = () => {
   const [value, setValue] = useState('dashboard');

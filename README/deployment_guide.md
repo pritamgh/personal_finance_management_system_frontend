@@ -250,3 +250,7 @@ jobs:
 ---
 
 Let me know if you'd like help **verifying your current setup**, generating a **Terraform/CloudFormation template**, or testing the deployment.
+
+---
+
+this is how I am also using in my Frontend. Now I want to deploy this frontend in AWS via Github actions. I am bit confused about how to do this? What will be the best strategy of deploying?
